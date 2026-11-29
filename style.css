@@ -431,3 +431,11 @@ dialog button { margin-top: 12px; background: #333; color: #fff; border: 0; bord
 .dark dialog { background: #1d2127; color: #e9ecef; }
 .dark dialog button { background: #e9ecef; color: #14171b; }
 .topbar strong { white-space: nowrap; }
+
+/* narrow phones: keep the theme button inside the top bar */
+@media (max-width: 430px) {
+    .topbar { gap: 10px; padding: 10px 12px; }
+    .topbar nav { gap: 10px; }
+    .topbar nav a { font-size: 13px; }
+    .theme-btn { padding: 5px 10px; flex-shrink: 0; }
+}
