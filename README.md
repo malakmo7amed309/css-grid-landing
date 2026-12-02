@@ -1,16 +1,10 @@
 # Product Grid Landing
 
-A responsive product-showcase landing page built entirely with CSS Grid - no
-frameworks, no JavaScript. The layout rearranges itself across three breakpoints
-using named grid areas.
+A product landing page built entirely with CSS Grid, with no framework and no build step. The mosaic rearranges itself across three breakpoints with named grid areas, and every link opens an accessible detail dialog.
 
 **Live demo:** https://malakmo7amed309.github.io/css-grid-landing/
 
-## Screenshots
-
-| Desktop (4-column grid) | Mobile (stacked) |
-| --- | --- |
-| ![Desktop](docs/screenshot-desktop.png) | ![Mobile](docs/screenshot-mobile.png) |
+![Screenshot](docs/screenshot.png)
 
 ## Features
 
@@ -31,7 +25,3 @@ using named grid areas.
 ## Run locally
 
 Open `index.html` in a browser. No build step.
-
-## Author
-
-Malak Mohamed - [GitHub](https://github.com/malakmo7amed309)
